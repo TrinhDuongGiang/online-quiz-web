@@ -57,7 +57,7 @@ The platform includes multiple-choice questions for all core high school subject
 ## 3. Technologies Used
 - **HTML** – Website structure  
 - **CSS** – Styling and responsive design  
-- **AI API (Pre-trained AI API)** – Intelligent question answering and learning support  
+- **AI API** – Intelligent question answering and learning support  
 
 ---
 
